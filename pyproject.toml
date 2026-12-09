@@ -1,0 +1,11 @@
+[project]
+name = "rawsearcher"
+version = "1.0.0"
+description = "RAWSearcher v1.0 — Auditoria forense somente leitura de emuladores Android, trapaças e memória RAM (Python + Rust) para Windows"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+rawsearcher = "unitsearch_core.cli:main"
+rawsearcher-gui = "unitsearch_core.gui:launch_gui"

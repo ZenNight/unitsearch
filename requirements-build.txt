@@ -1,0 +1,2 @@
+# Dependência apenas para gerar o executável standalone dist\UnitSearch.exe
+pyinstaller>=6.0

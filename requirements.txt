@@ -1,0 +1,7 @@
+# UnitSearch v2.0 não possui dependências externas obrigatórias!
+# Toda a camada Windows (processos, módulos, janelas, serviços, drivers,
+# sockets TCP, adaptadores de rede, DNS, PE VersionInfo, Authenticode,
+# descompressão MAM do Prefetch e NTFS USN Journal) usa ctypes + stdlib Python.
+#
+# Opcional (não obrigatório):
+# psutil>=5.9

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# PyInstaller & Rust build outputs
+build/
+dist/
+rust_memscan/target/
+bin/*.exe
+
+# Relatórios gerados localmente
+relatorio_rawsearcher_*.json
+relatorio_rawsearcher_*.html
+relatorio_unitsearch_*.json
+relatorio_unitsearch_*.html
+*.pf
+
+# Índices locais do CodeGraph
+.codegraph/
+codegraph.db*
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
